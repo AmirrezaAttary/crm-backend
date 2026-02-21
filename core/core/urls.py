@@ -40,6 +40,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     # local urls
     path("accounts/", include('app.accounts.urls')),
+    path("crm/", include('app.crm.urls')),
 
     # api urls
     path('api-auth/', include('rest_framework.urls')),
