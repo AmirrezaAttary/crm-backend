@@ -29,7 +29,7 @@ class Employee(models.Model):
     phone = models.CharField(max_length=15, blank=True)
 
     def __str__(self):
-        return self.user.username
+        return self.user.phone_number
 
     def is_sales(self):
         return self.department.name == "Sales"
